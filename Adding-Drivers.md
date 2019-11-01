@@ -17,7 +17,7 @@ The details section of the device configuration determines how the driver should
 - description: specifies a description of the driver
 - load: specifies a load mode, "auto" for automatic or "request" to ask the user whether to load it
 - author: specifies the author to be displayed on screen
-## PCIConfig example code
+## PCIConfig example
 The driver will be located at Z:\HengstOS\System32\Drivers\Ether\RTL8139, therefore the namespace must be Ether and the
 driver must be RTL8139, here is the code for the RTL8139 driver configuration:
 ```
